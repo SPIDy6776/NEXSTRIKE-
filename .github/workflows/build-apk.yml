@@ -37,6 +37,7 @@ jobs:
           targetPlatform: Android
           buildsPath: build
           buildName: NEXSTRIKE.apk
+          versioning: None
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
